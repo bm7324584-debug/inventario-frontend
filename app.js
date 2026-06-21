@@ -1,4 +1,4 @@
-const API_URL = "https://inventario-backend-1-qbq3.onrender.com";
+const API_URL ="https://inventario-backend-1-qbq3.onrender.com/productos";
 
 async function obtenerProductos() {
   try {
